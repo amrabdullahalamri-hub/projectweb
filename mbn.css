@@ -1,0 +1,131 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+line-height:1.7;
+}
+
+header{
+background:linear-gradient(135deg,#0066ff,#00bfff);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+header h1{
+font-size:42px;
+}
+
+section h2{
+text-align:center;
+margin:40px 0 20px;
+color:#0066ff;
+}
+
+.courses{
+width:90%;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+article{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+article h3{
+color:#0066ff;
+margin-bottom:10px;
+}
+
+article a{
+display:inline-block;
+margin-top:10px;
+background:#0066ff;
+color:white;
+padding:10px 20px;
+border-radius:10px;
+text-decoration:none;
+}
+
+.admin-panel{
+width:90%;
+margin:40px auto;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.admin-panel input,
+.admin-panel textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+}
+
+.admin-panel button{
+background:#0066ff;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.edit-btn{
+background:orange;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:8px;
+cursor:pointer;
+margin-left:5px;
+}
+
+.delete-btn{
+background:red;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.contact{
+background:#1e293b;
+padding:40px;
+text-align:center;
+margin-top:40px;
+}
+
+.contact h2{
+color:white;
+}
+
+.contact a{
+display:inline-block;
+background:#0066ff;
+color:white;
+padding:10px 20px;
+margin:10px;
+border-radius:10px;
+text-decoration:none;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}

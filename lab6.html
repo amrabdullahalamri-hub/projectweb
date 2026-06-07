@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية تعلم ببساطة</title>
+
+    <link rel="stylesheet" href="mbn.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>أكاديمية تعلم ببساطة</h1>
+        <p>تعلم البرمجة والتقنية من الصفر حتى الاحتراف</p>
+    </header>
+
+    <section>
+        <h2>الكورسات المتوفرة</h2>
+
+        <div class="courses" id="coursesContainer"></div>
+    </section>
+
+    <section class="admin-panel">
+
+        <h2>لوحة المدير</h2>
+
+        <input type="text" id="courseTitle" placeholder="اسم الدورة">
+
+        <textarea id="courseDesc" placeholder="وصف الدورة"></textarea>
+
+        <input type="number" id="courseLessons" placeholder="عدد الدروس">
+
+        <button onclick="addCourse()">إضافة دورة</button>
+
+    </section>
+
+    <section class="contact">
+        <h2>تواصل معنا</h2>
+        <a href="mailto:amrabdullahalameri@gmail.com">البريد الإلكتروني</a>
+        <a href="https://wa.me/967739605503">واتساب</a>
+    </section>
+
+    <footer>
+        جميع الحقوق محفوظة © 2026
+    </footer>
+
+    <script src="bim.js"></script>
+
+</body>
+
+</html>

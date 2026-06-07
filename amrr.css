@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#1e293b;
+}
+
+/* الهيدر */
+header{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:32px;
+}
+
+/* البحث */
+.search-box{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.search-box label{
+    display:block;
+    font-size:20px;
+    font-weight:bold;
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.search-box input{
+    width:80%;
+    max-width:500px;
+    padding:12px;
+    border:2px solid #cbd5e1;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.search-box input:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.3);
+}
+
+/* بطاقات المدربين */
+.trainers{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    padding-bottom:40px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:10px;
+    line-height:1.8;
+}
+
+textarea{
+    width:100%;
+    padding:10px;
+    border:2px solid #cbd5e1;
+    border-radius:10px;
+    resize:none;
+    margin-top:10px;
+}
+
+textarea:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+/* الفوتر */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
